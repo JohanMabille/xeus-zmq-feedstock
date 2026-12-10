@@ -1,5 +1,5 @@
 context:
-  version: "4.1.2"
+  version: "5.0.0"
   build_number: 0
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/jupyter-xeus/xeus-zmq/archive/${{ version }}.tar.gz
-  sha256: ba83e494e25fa01484a9e74ced1922036199d28ec5443565fafca08b561874a5
+  sha256: 7ab422d091c8ea989d9bec36ebdf3ac607d6ce861ad2315c30cb0af298576f29
 
 build:
   number: ${{ build_number }}
@@ -30,7 +30,7 @@ requirements:
     - cppzmq >=4.8.1,<5
     - zeromq
     - openssl <4.0
-    - xeus >=6,<7.0
+    - xeus >=7,<8.0
     - if: linux
       then:
         - libuuid
